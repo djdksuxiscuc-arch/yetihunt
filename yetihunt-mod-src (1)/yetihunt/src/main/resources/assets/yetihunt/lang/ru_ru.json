@@ -1,0 +1,14 @@
+{
+  "itemGroup.yetihunt": "Охота на йети",
+  "block.yetihunt.bear_trap": "Капкан",
+  "block.yetihunt.ancient_idol": "Древний идол",
+  "item.yetihunt.rifle": "Ружьё",
+  "item.yetihunt.rifle_bullet": "Пуля для ружья",
+  "item.yetihunt.medkit": "Аптечка",
+  "item.yetihunt.cache_map": "Карта схрона",
+  "entity.yetihunt.yeti": "Йети",
+  "message.yetihunt.no_ammo": "Нет патронов!",
+  "message.yetihunt.yeti_trapped": "Йети попал в капкан! Идите на его крик...",
+  "message.yetihunt.saved": "Игра сохранена",
+  "message.yetihunt.victory": "Идол разрушен... Проклятие горы снято."
+}

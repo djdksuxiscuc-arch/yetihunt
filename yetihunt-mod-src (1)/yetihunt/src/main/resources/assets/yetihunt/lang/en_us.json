@@ -1,0 +1,14 @@
+{
+  "itemGroup.yetihunt": "Yeti Hunt",
+  "block.yetihunt.bear_trap": "Bear Trap",
+  "block.yetihunt.ancient_idol": "Ancient Idol",
+  "item.yetihunt.rifle": "Rifle",
+  "item.yetihunt.rifle_bullet": "Rifle Bullet",
+  "item.yetihunt.medkit": "Medkit",
+  "item.yetihunt.cache_map": "Cache Map",
+  "entity.yetihunt.yeti": "Yeti",
+  "message.yetihunt.no_ammo": "Out of ammo!",
+  "message.yetihunt.yeti_trapped": "The yeti is caught in a trap! Follow his roar...",
+  "message.yetihunt.saved": "Game saved",
+  "message.yetihunt.victory": "The idol is shattered... The curse of the mountain is lifted."
+}
