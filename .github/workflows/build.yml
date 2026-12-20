@@ -7,6 +7,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: "yetihunt-mod-src (1)/yetihunt"
     steps:
       - uses: actions/checkout@v4
 
@@ -28,4 +31,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: yetihunt-mod
-          path: build/libs/*.jar
+          path: "yetihunt-mod-src (1)/yetihunt/build/libs/*.jar"
