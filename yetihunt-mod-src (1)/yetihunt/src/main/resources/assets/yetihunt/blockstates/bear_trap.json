@@ -1,1 +1,19 @@
-{ "variants": { "": { "model": "yetihunt:block/bear_trap" } } }
+{
+ "variants": {
+  "stage=0": {
+   "model": "yetihunt:block/bear_trap_0"
+  },
+  "stage=1": {
+   "model": "yetihunt:block/bear_trap_1"
+  },
+  "stage=2": {
+   "model": "yetihunt:block/bear_trap_2"
+  },
+  "stage=3": {
+   "model": "yetihunt:block/bear_trap_3"
+  },
+  "stage=4": {
+   "model": "yetihunt:block/bear_trap_4"
+  }
+ }
+}
