@@ -1,6 +1,7 @@
 package com.example.yetihunt.registry;
 
 import com.example.yetihunt.YetiHunt;
+import com.example.yetihunt.entity.DroneEntity;
 import com.example.yetihunt.entity.YetiEntity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
@@ -17,4 +18,11 @@ public class ModEntities {
                     .sized(1.2F, 2.8F)
                     .clientTrackingRange(12)
                     .build(YetiHunt.MODID + ":yeti"));
+
+    public static final RegistryObject<EntityType<DroneEntity>> DRONE = ENTITIES.register("drone",
+            () -> EntityType.Builder.<DroneEntity>of(DroneEntity::new, MobCategory.MISC)
+                    .sized(0.9F, 0.3F)
+                    .clientTrackingRange(10)
+                    .updateInterval(1)
+                    .build(YetiHunt.MODID + ":drone"));
 }

@@ -1,6 +1,7 @@
 package com.example.yetihunt.events;
 
 import com.example.yetihunt.YetiHunt;
+import com.example.yetihunt.entity.DroneEntity;
 import com.example.yetihunt.entity.YetiEntity;
 import com.example.yetihunt.registry.ModBlocks;
 import com.example.yetihunt.world.GameSetup;
@@ -19,6 +20,9 @@ import net.minecraft.world.level.block.BedBlock;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.event.entity.EntityJoinLevelEvent;
+import net.minecraftforge.event.entity.living.LivingDeathEvent;
+import net.minecraftforge.event.entity.living.LivingHurtEvent;
+import net.minecraftforge.event.entity.player.AttackEntityEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.event.entity.player.PlayerInteractEvent;
 import net.minecraftforge.event.level.BlockEvent;
@@ -105,5 +109,33 @@ public class ForgeEvents {
                 GameSetup.onCacheOpened(sl, data, pos);
             }
         }
+    }
+
+    // ---------------------------------------------------- дрон
+
+    /** Пустой рукой на близком расстоянии ЛКМ по дрону — забрать его. */
+    @SubscribeEvent
+    public static void onAttackEntity(AttackEntityEvent event) {
+        if (!(event.getTarget() instanceof DroneEntity drone)) return;
+        event.setCanceled(true);
+        Player player = event.getEntity();
+        if (!player.level().isClientSide && player.getMainHandItem().isEmpty() && player.distanceTo(drone) <= 4.5F) {
+            drone.pickUp(player);
+        }
+    }
+
+    @SubscribeEvent
+    public static void onPlayerHurt(LivingHurtEvent event) {
+        if (event.getEntity() instanceof ServerPlayer sp) DroneEntity.stopPilotingFor(sp);
+    }
+
+    @SubscribeEvent
+    public static void onPlayerDeath(LivingDeathEvent event) {
+        if (event.getEntity() instanceof ServerPlayer sp) DroneEntity.stopPilotingFor(sp);
+    }
+
+    @SubscribeEvent
+    public static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
+        if (event.getEntity() instanceof ServerPlayer sp) DroneEntity.stopPilotingFor(sp);
     }
 }

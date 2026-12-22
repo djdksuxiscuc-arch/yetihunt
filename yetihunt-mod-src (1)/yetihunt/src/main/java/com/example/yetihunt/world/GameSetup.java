@@ -36,6 +36,9 @@ public final class GameSetup {
             chest.setItem(2, new ItemStack(ModItems.BEAR_TRAP.get(), 5));
             chest.setItem(3, new ItemStack(ModItems.MEDKIT.get(), 3));
             chest.setItem(4, makeMap(level, cache1));
+            chest.setItem(5, new ItemStack(ModItems.DRONE.get()));
+            chest.setItem(6, new ItemStack(ModItems.DRONE_CONTROLLER.get()));
+            chest.setItem(7, new ItemStack(ModItems.BATTERY.get(), 4));
         }
 
         // пещера йети: не слишком близко и не слишком далеко от старта

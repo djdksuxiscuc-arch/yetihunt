@@ -182,6 +182,7 @@ public final class WorldBuilder {
         items.add(new ItemStack(ModItems.BULLET.get(), 2 + r.nextInt(19)));   // 2..20
         items.add(new ItemStack(ModItems.MEDKIT.get(), 1 + r.nextInt(3)));    // 1..3
         items.add(new ItemStack(ModItems.BEAR_TRAP.get(), 2 + r.nextInt(4))); // 2..5
+        items.add(new ItemStack(ModItems.BATTERY.get(), 1 + r.nextInt(3)));   // 1..3
         List<Integer> slots = new ArrayList<>();
         for (int i = 0; i < chest.getContainerSize(); i++) slots.add(i);
         Collections.shuffle(slots, new java.util.Random(r.nextLong()));

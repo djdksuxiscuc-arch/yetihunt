@@ -21,6 +21,9 @@ public class ModTabs {
                         out.accept(ModItems.BULLET.get());
                         out.accept(ModItems.BEAR_TRAP.get());
                         out.accept(ModItems.MEDKIT.get());
+                        out.accept(ModItems.DRONE.get());
+                        out.accept(ModItems.DRONE_CONTROLLER.get());
+                        out.accept(ModItems.BATTERY.get());
                         out.accept(ModItems.IDOL.get());
                     })
                     .build());
